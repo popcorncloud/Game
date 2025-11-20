@@ -1,10 +1,10 @@
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: linear-gradient(135deg, #014418, #1b3384);
     margin: 0;
     padding: 20px;
     min-height: 100vh;
-    color: white;
+    color: rgba(255, 255, 255, 0.833);
 }
 
 .question-text{
@@ -24,7 +24,7 @@ body {
 
 .loader{
   position:fixed; inset:0;
-  background:#111; color:#fff;
+  background:#111; color:#ffffffdc;
   display:flex; align-items:center; justify-content:center;
   z-index:9999;
 }
@@ -57,8 +57,8 @@ input {
 button {
     padding: 12px 24px;
     font-size: 16px;
-    background: #4CAF50;
-    color: white;
+    background: #277029;
+    color: rgba(255, 255, 255, 0.905);
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -66,7 +66,7 @@ button {
 }
 
 button:hover {
-    background: #45a049;
+    background: #103e13;
 }
 
 .header {
@@ -97,19 +97,20 @@ button:hover {
 .answers button {
     padding: 15px;
     font-size: 16px;
-    background: #3498db;
+    background: #166c82bb;
 }
 
 .answers button:hover {
-    background: #2980b9;
+    background: #f3c12bbb;
+    cursor: none;
 }
 
 .answers button.correct {
-    background: #27ae60;
+    background: #0e6432df;
 }
 
 .answers button.wrong {
-    background: #e74c3c;
+    background: #6d1b12da;
 }
 
 .leaderboard-preview, .leaderboard {
